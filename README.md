@@ -1,1 +1,1 @@
-# test_python_playwright_internet_shop
+# python_playwright_internet_shop
